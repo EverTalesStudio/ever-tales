@@ -2,565 +2,297 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ever Tales | MOONLIGHT</title>
+<title>The Message At 11:11 PM | Ever Tales</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
 
-    <style>
-        /* GENERAL STYLING */
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+body {
+    background: #27100f;
+    color: #21120f;
+    font-family: 'Cormorant Garamond', serif;
+}
 
-        html {
-            scroll-behavior: smooth;
-        }
+/* HEADER */
 
-        body {
-            background-color: #f3e7d4;
-            color: #593b2a;
-            font-family: 'Poppins', sans-serif;
-            line-height: 1.7;
-        }
+header {
+    background: #e8d3ae;
+    padding: 22px;
+    border-bottom: 5px double #32110f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
+.logo {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 25px;
+    color: #800020;
+}
 
-        /* HEADER */
+nav a {
+    text-decoration: none;
+    color: #24120e;
+    margin: 0 12px;
+    font-family: 'Special Elite', cursive;
+    font-size: 15px;
+}
 
-        header {
-            text-align: center;
-            padding: 65px 20px 35px;
-            background: linear-gradient(
-                to bottom,
-                #e5c9a5,
-                #f3e7d4
-            );
-        }
+/* MAIN BACKGROUND */
 
-        header h1 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(3.5rem, 9vw, 6rem);
-            font-weight: 600;
-            letter-spacing: 3px;
-            color: #593b2a;
-            line-height: 1.2;
-        }
+main {
+    min-height: 90vh;
+    padding: 45px 15px;
+    background:
+      radial-gradient(ellipse at 15% 20%, #823b2d 0%, transparent 30%),
+      radial-gradient(ellipse at 85% 80%, #54201d 0%, transparent 35%),
+      #351413;
+}
 
-        .tagline {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(1.2rem, 3vw, 1.7rem);
-            font-style: italic;
-            color: #876447;
-            margin-top: 8px;
-        }
+/* NOTEBOOK PAPER */
 
-        .author-name {
-            margin-top: 18px;
-            font-size: 0.8rem;
-            letter-spacing: 5px;
-            color: #765039;
-        }
+.notebook {
+    position: relative;
+    max-width: 1050px;
+    min-height: 690px;
+    margin: auto;
+    padding: 65px 30px;
+    background-color: #ead8b8;
 
-        .decorative-line {
-            width: 90px;
-            height: 2px;
-            background: #bd9065;
-            margin: 25px auto 0;
-        }
+    background-image:
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 34px,
+        rgba(100, 55, 35, 0.12) 35px
+      ),
+      radial-gradient(#c9ae87 0.7px, transparent 0.7px);
 
-        /* NAVIGATION */
+    background-size: auto, 8px 8px;
 
-        nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 25px;
-            padding: 16px 20px;
-            background-color: #593b2a;
-            color: #fff4e3;
-        }
+    border: 9px double #25110e;
+    outline: 2px dashed #a47b58;
+    outline-offset: -19px;
 
-        nav a {
-            font-size: 0.85rem;
-            transition: color 0.3s;
-        }
+    box-shadow:
+      12px 15px 0 #160b09,
+      0 0 35px rgba(0,0,0,0.5);
 
-        nav a:hover {
-            color: #dfb98d;
-        }
+    text-align: center;
+    overflow: hidden;
+}
 
-        /* SEARCH SECTION */
+/* DECORATIONS */
 
-        .search-section {
-            text-align: center;
-            padding: 45px 20px 20px;
-        }
+.top-note {
+    font-family: 'Special Elite', cursive;
+    font-size: 15px;
+    letter-spacing: 5px;
+    color: #36201a;
+    margin-bottom: 35px;
+}
 
-        .search-section h2 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2.5rem;
-            margin-bottom: 8px;
-        }
+.decoration {
+    color: #800020;
+    font-size: 38px;
+    letter-spacing: 15px;
+}
 
-        .search-section p {
-            color: #876447;
-            margin-bottom: 22px;
-        }
+.side-text {
+    position: absolute;
+    left: 25px;
+    top: 45%;
+    writing-mode: vertical-rl;
+    font-family: 'Special Elite', cursive;
+    color: #800020;
+    letter-spacing: 5px;
+    font-size: 13px;
+}
 
-        .search-box {
-            display: block;
-            width: min(100%, 550px);
-            margin: 0 auto;
-            padding: 15px 20px;
-            border: 1px solid #bd9065;
-            border-radius: 30px;
-            background: #fffaf2;
-            color: #593b2a;
-            font-family: 'Poppins', sans-serif;
-            font-size: 0.95rem;
-            outline: none;
-            transition: box-shadow 0.3s;
-        }
+/* STORY TITLE */
 
-        .search-box:focus {
-            box-shadow: 0 0 0 3px #dfc5a5;
-        }
+h1 {
+    font-family: 'Cinzel Decorative', serif;
+    font-weight: 900;
+    font-size: clamp(35px, 7vw, 75px);
+    line-height: 1.4;
+    color: #800020;
 
-        .search-box::placeholder {
-            color: #a58a70;
-        }
+    text-shadow:
+       2px 2px #c49b80,
+       4px 4px rgba(50, 10, 10, 0.3);
 
-        /* GENRE SECTION */
+    margin: 25px auto;
+    max-width: 850px;
+}
 
-        .genres-section {
-            padding: 35px 8% 80px;
-        }
+.title-line {
+    width: 65%;
+    height: 3px;
+    background: #26110e;
+    margin: 25px auto;
+}
 
-        .section-title {
-            text-align: center;
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(2.5rem, 5vw, 3.5rem);
-            margin-bottom: 10px;
-        }
+/* SUBTITLE */
 
-        .section-description {
-            text-align: center;
-            color: #876447;
-            margin-bottom: 35px;
-        }
+.subtitle {
+    font-size: 29px;
+    font-style: italic;
+    color: #321714;
+    margin: 20px 0;
+}
 
-        .genre-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 22px;
-        }
+.quote {
+    font-family: 'Special Elite', cursive;
+    color: #800020;
+    font-size: 16px;
+    margin: 35px auto;
+    max-width: 500px;
+    line-height: 1.8;
+}
 
-        .genre-card {
-            min-height: 185px;
-            padding: 25px 15px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            background: #fff8ed;
-            border: 1px solid #dfc5a5;
-            border-radius: 8px;
-            color: #593b2a;
-            cursor: pointer;
-            transition:
-                transform 0.3s,
-                background-color 0.3s,
-                box-shadow 0.3s;
-        }
+/* BUTTON */
 
-        .genre-card:hover,
-        .genre-card.active {
-            background: #e6c9a6;
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px #593b2a18;
-        }
+.read-button {
+    display: inline-block;
+    padding: 16px 35px;
+    background: #800020;
+    color: #f0dfc2;
+    border: 4px double #ead8b8;
+    outline: 2px solid #800020;
+    text-decoration: none;
+    font-family: 'Special Elite', cursive;
+    font-size: 19px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
 
-        .genre-icon {
-            font-size: 2rem;
-            margin-bottom: 8px;
-        }
+.read-button:hover {
+    background: #28100f;
+    transform: scale(1.05);
+}
 
-        .genre-card h3 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.7rem;
-            font-weight: 600;
-        }
+/* BOTTOM DECORATION */
 
-        .genre-card p {
-            font-size: 0.75rem;
-            color: #876447;
-            margin-top: 5px;
-        }
+.bottom {
+    margin-top: 55px;
+    font-size: 30px;
+    color: #800020;
+}
 
-        .no-results {
-            display: none;
-            text-align: center;
-            padding: 35px 10px;
-            color: #876447;
-        }
+.author {
+    font-family: 'Special Elite', cursive;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #271411;
+    margin-top: 15px;
+}
 
-        .no-results.show {
-            display: block;
-        }
+/* FOOTER */
 
-        /* AUTHOR SECTION */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #e8d3ae;
+    font-family: 'Special Elite', cursive;
+    font-size: 13px;
+}
 
-        .author-section {
-            background: #593b2a;
-            color: #fff4e3;
-            padding: 75px 8%;
-        }
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
 
-        .author-content {
-            max-width: 850px;
-            margin: auto;
-            text-align: center;
-        }
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
 
-        .author-label {
-            color: #dfb98d;
-            font-size: 0.8rem;
-            letter-spacing: 5px;
-            text-transform: uppercase;
-        }
+    .notebook {
+        padding: 65px 25px;
+    }
 
-        .author-content h2 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(2.8rem, 6vw, 4.5rem);
-            font-weight: 500;
-            margin: 12px 0 30px;
-        }
-
-        .author-content p {
-            font-size: 0.98rem;
-            font-weight: 300;
-            line-height: 2;
-            color: #f0dfca;
-            margin-bottom: 22px;
-        }
-
-        .author-divider {
-            width: 65px;
-            height: 2px;
-            background: #bd9065;
-            margin: 30px auto;
-        }
-
-        .signature {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.5rem;
-            font-style: italic;
-            color: #dfb98d;
-            margin-top: 30px;
-        }
-
-        .signature strong {
-            display: block;
-            font-size: 2.5rem;
-            letter-spacing: 4px;
-            font-style: normal;
-            font-weight: 600;
-            margin-top: 5px;
-        }
-
-        /* FOOTER */
-
-        footer {
-            background: #38251b;
-            color: #dfc5a5;
-            text-align: center;
-            padding: 25px 15px;
-            font-size: 0.8rem;
-        }
-
-        footer p + p {
-            margin-top: 5px;
-        }
-
-        /* RESPONSIVE DESIGN */
-
-        @media (max-width: 900px) {
-            .genre-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-        }
-
-        @media (max-width: 500px) {
-            header {
-                padding: 45px 15px 30px;
-            }
-
-            nav {
-                gap: 14px;
-                padding: 15px 10px;
-            }
-
-            nav a {
-                font-size: 0.78rem;
-            }
-
-            .genres-section {
-                padding: 30px 5% 55px;
-            }
-
-            .genre-grid {
-                gap: 12px;
-            }
-
-            .genre-card {
-                min-height: 155px;
-                padding: 18px 8px;
-            }
-
-            .genre-card h3 {
-                font-size: 1.45rem;
-            }
-
-            .author-section {
-                padding: 55px 7%;
-            }
-
-            .author-content p {
-                font-size: 0.9rem;
-            }
-        }
-    </style>
+    .side-text {
+        display: none;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- WEBSITE TITLE AND TAGLINE -->
-
-    <header id="home">
-        <h1>Ever Tales</h1>
-
-        <p class="tagline">
-            Where imagination finds its words.
-        </p>
-
-        <p class="author-name">A WORLD BY MOONLIGHT</p>
-
-        <div class="decorative-line"></div>
-    </header>
-
-    <!-- NAVIGATION MENU -->
+<header>
+    <div class="logo">✦ EVER TALES ✦</div>
 
     <nav>
-        <a href="#home">Home</a>
-        <a href="#genres">Explore Genres</a>
-        <a href="#about">About the Author</a>
+        <a href="index.html">Home</a>
+        <a href="#story">Story</a>
+        <a href="#about">About</a>
     </nav>
+</header>
 
-    <!-- SEARCH BAR -->
+<main>
 
-    <section class="search-section">
-        <h2>Find Your Next Tale</h2>
+<section class="notebook" id="story">
 
-        <p>
-            What kind of world would you like to explore today?
-        </p>
+    <div class="side-text">
+        EVERY STORY HAS A SECRET
+    </div>
 
-        <input
-            type="search"
-            class="search-box"
-            id="genreSearch"
-            placeholder="Search mystery, romance, fantasy..."
-            aria-label="Search story genres"
-        >
-    </section>
+    <div class="top-note">
+        A TALE OF MYSTERY • MEMORIES • TIME
+    </div>
 
-    <!-- GENRE COLLECTION -->
+    <div class="decoration">
+        ✦ ❧ ✦
+    </div>
 
-    <section class="genres-section" id="genres">
+    <h1>
+        The Message<br>
+        At 11:11 PM
+    </h1>
 
-        <h2 class="section-title">Explore the Genres</h2>
+    <div class="title-line"></div>
 
-        <p class="section-description">
-            Seven worlds. A thousand feelings. Endless stories.
-        </p>
+    <p class="subtitle">
+        Some messages are never meant to be forgotten.
+    </p>
 
-        <div class="genre-grid" id="genreGrid">
+    <div class="quote">
+        "What if one message could change everything?"
+    </div>
 
-            <a class="genre-card"
-               href="#"
-               data-genre="mystery">
-                <span class="genre-icon" aria-hidden="true">⌕</span>
-                <h3>Mystery</h3>
-                <p>Secrets waiting to be uncovered</p>
-            </a>
+    <a href="episode1.html" class="read-button">
+        READ THE STORY ✦
+    </a>
 
-            <a class="genre-card"
-               href="#"
-               data-genre="romance">
-                <span class="genre-icon" aria-hidden="true">♡</span>
-                <h3>Romance</h3>
-                <p>Hearts, love, and longing</p>
-            </a>
+    <div class="bottom">
+        ❧ ✧ ❦ ✧ ❧
+    </div>
 
-            <a class="genre-card"
-               href="#"
-               data-genre="psychological">
-                <span class="genre-icon" aria-hidden="true">◉</span>
-                <h3>Psychological</h3>
-                <p>Inside the human mind</p>
-            </a>
+    <div class="author">
+        AN EVER TALES ORIGINAL
+    </div>
 
-            <a class="genre-card"
-               href="#"
-               data-genre="suspense">
-                <span class="genre-icon" aria-hidden="true">⌛</span>
-                <h3>Suspense</h3>
-                <p>Every second holds a secret</p>
-            </a>
+</section>
 
-            <a class="genre-card"
-               href="#"
-               data-genre="fantasy">
-                <span class="genre-icon" aria-hidden="true">✧</span>
-                <h3>Fantasy</h3>
-                <p>Worlds beyond imagination</p>
-            </a>
+</main>
 
-            <a class="genre-card"
-               href="#"
-               data-genre="horror">
-                <span class="genre-icon" aria-hidden="true">☾</span>
-                <h3>Horror</h3>
-                <p>Where darkness comes alive</p>
-            </a>
-
-            <a class="genre-card"
-               href="#"
-               data-genre="emotional">
-                <span class="genre-icon" aria-hidden="true">♡</span>
-                <h3>Emotional</h3>
-                <p>Stories that touch the soul</p>
-            </a>
-
-        </div>
-
-        <p class="no-results" id="noResults">
-            No matching genre found. Try another search.
-        </p>
-
-    </section>
-
-    <!-- ABOUT THE AUTHOR -->
-
-    <section class="author-section" id="about">
-
-        <div class="author-content">
-
-            <p class="author-label">Behind Every Story</p>
-
-            <h2>About the Author</h2>
-
-            <p>
-                Hello, my fellow readers..
-            </p>
-
-            <p>
-                I'm a young author who loves to imagine and write them.
-                My mind is full of stories and an endless love for
-                imagination... I love creating fictional worlds,
-                unforgettable characters and stories with different
-                emotions... For me, writing isn't just putting words
-                together. It's about creating a place where readers
-                can feel, imagine and connect to it.
-            </p>
-
-            <div class="author-divider"></div>
-
-            <p>
-                So welcome to my universe of stories. There's always
-                something new waiting to be discovered..
-            </p>
-
-            <div class="signature">
-                With love, from the author
-
-                <strong>MOONLIGHT</strong>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- FOOTER -->
-
-    <footer>
-        <p>Ever Tales © <span id="year"></span></p>
-        <p>Where imagination finds its words.</p>
-        <p>Written with love by MOONLIGHT.</p>
-    </footer>
-
-    <!-- SEARCH FUNCTIONALITY -->
-
-    <script>
-        const searchInput = document.getElementById("genreSearch");
-        const genreCards = document.querySelectorAll(".genre-card");
-        const noResults = document.getElementById("noResults");
-
-        searchInput.addEventListener("input", function () {
-            const query = this.value.trim().toLowerCase();
-            let visibleCount = 0;
-
-            genreCards.forEach(function (card) {
-                const genre = card.dataset.genre.toLowerCase();
-                const cardText = card.textContent.toLowerCase();
-
-                const matches =
-                    genre.includes(query) || cardText.includes(query);
-
-                card.style.display = matches ? "flex" : "none";
-
-                if (matches) {
-                    visibleCount++;
-                }
-            });
-
-            noResults.classList.toggle("show", visibleCount === 0);
-        });
-
-        // Highlight the selected genre when clicked.
-        genreCards.forEach(function (card) {
-            card.addEventListener("click", function (event) {
-                event.preventDefault();
-
-                genreCards.forEach(function (item) {
-                    item.classList.remove("active");
-                });
-
-                card.classList.add("active");
-
-                // Show the selected genre in the search bar.
-                searchInput.value = card.dataset.genre;
-                searchInput.dispatchEvent(new Event("input"));
-
-                // Keep the chosen genre highlighted.
-                card.classList.add("active");
-            });
-        });
-
-        // Automatically update the copyright year.
-        document.getElementById("year").textContent =
-            new Date().getFullYear();
-    </script>
+<footer id="about">
+    © 2026 EVER TALES — WHERE STORIES LIVE FOREVER
+</footer>
 
 </body>
 </html>
