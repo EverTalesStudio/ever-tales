@@ -397,7 +397,7 @@
         <div class="genre-grid" id="genreGrid">
 
             <a class="genre-card"
-               href="1111.html"
+               href="#storyResults"
                data-genre="mystery">
                 <span class="genre-icon" aria-hidden="true">⌕</span>
                 <h3>Mystery</h3>
@@ -405,7 +405,7 @@
             </a>
 
             <a class="genre-card"
-               href="1111.html"
+               href="#storyResults"
                data-genre="romance">
                 <span class="genre-icon" aria-hidden="true">♡</span>
                 <h3>Romance</h3>
@@ -421,7 +421,7 @@
             </a>
 
             <a class="genre-card"
-               href="1111.html"
+               href="#storyResults"
                data-genre="suspense">
                 <span class="genre-icon" aria-hidden="true">⌛</span>
                 <h3>Suspense</h3>
@@ -459,7 +459,15 @@
         </p>
 
     </section>
+<section id="storyResults" class="story-results">
+  <h2>Stories</h2>
 
+  <a href="1111.html" class="story-card">
+    <h3>The Message At 11:11PM</h3>
+    <p>A mystery waiting to be uncovered...</p>
+    <span>Read Story →</span>
+  </a>
+</section>
     <!-- ABOUT THE AUTHOR -->
 
     <section class="author-section" id="about">
@@ -533,7 +541,19 @@
                     visibleCount++;
                 }
             });
+const storyResults = document.getElementById("storyResults");
 
+genreCards.forEach(function(card) {
+  card.addEventListener("click", function() {
+    const genre = card.dataset.genre.toLowerCase();
+
+    if (["mystery", "suspense", "romance"].includes(genre)) {
+      storyResults.style.display = "block";
+    } else {
+      storyResults.style.display = "none";
+    }
+  });
+});
             noResults.classList.toggle("show", visibleCount === 0);
         });
 
