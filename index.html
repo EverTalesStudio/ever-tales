@@ -540,7 +540,17 @@
         // Highlight the selected genre when clicked.
         genreCards.forEach(function (card) {
             card.addEventListener("click", function (event) {
-                event.preventDefault();
+        if(card.dataset.genre ===
+           "Mystery") {
+            window.location.href =
+                "1111.html";
+            return;
+        }
+            
+    
+
+            
+             event.preventDefault();
 
                 genreCards.forEach(function (item) {
                     item.classList.remove("active");
